@@ -1,0 +1,57 @@
+<!doctype html>
+<html>
+  <head>
+    <title>ATM Simulator</title>
+    <style>
+      body {
+        font-family: Arial;
+        padding: 20px;
+      }
+      input {
+        width: 60px;
+        margin: 5px;
+      }
+      button {
+        margin: 5px;
+      }
+      .box {
+        margin-bottom: 20px;
+      }
+    </style>
+  </head>
+  <body>
+    <h2>🏦 ATM Simulator</h2>
+
+    <div class="box">
+      <h3>Account</h3>
+      <p>Balance: $<span id="balance"></span></p>
+    </div>
+
+    <div class="box">
+      <h3>ATM Cash Inventory</h3>
+      <pre id="inventory"></pre>
+    </div>
+
+    <div class="box">
+      <h3>Deposit (Enter Notes)</h3>
+      100$: <input type="number" id="d100" value="0" /><br />
+      50$: <input type="number" id="d50" value="0" /><br />
+      20$: <input type="number" id="d20" value="0" /><br />
+      10$: <input type="number" id="d10" value="0" /><br />
+      <button onclick="deposit()">Deposit</button>
+    </div>
+
+    <div class="box">
+      <h3>Withdraw</h3>
+      Amount: <input type="number" id="withdrawAmount" />
+      <button onclick="withdraw()">Withdraw</button>
+    </div>
+
+    <div class="box">
+      <h3>Output</h3>
+      <pre id="output"></pre>
+    </div>
+
+    <script src="./index.js"></script>
+  </body>
+</html>
